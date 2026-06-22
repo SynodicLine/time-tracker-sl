@@ -1,0 +1,11 @@
+{
+    "id": "time-tracker-sl",
+    "name": "Time tracker SL",
+    "version": "1.0.0",
+    "minAppVersion": "1.0.0",
+    "description": "Visual time tracking with infinite-scroll timeline, hierarchical reports, and one-click invoicing. Data stays in your vault as markdown.",
+    "author": "SynodicLine",
+    "authorUrl": "https://github.com/SynodicLine",
+    "isDesktopOnly": false,
+    "main": "main.js"
+}
